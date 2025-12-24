@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<head>
+  <title>RARE HANU</title>
+  <link rel="icon" type="image/png" href="perfumephoto/rare hanu.jpeg">
+</head>
+
+<link rel="stylesheet" href="dashboard.css"/>
+<script defer src="script.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+
+<!-- OFFER BAR -->
+<div class="offer-bar">UPTO 25% OFF ON BEST-SELLING FRAGRANCES</div>
+
+<!-- NAVBAR -->
+<header id="navbar">
+    <a href="../index.html" class="logo" style="cursor:pointer;">
+    <img src="perfumephoto/rare_hanu-removebg-preview.png" alt="logo">
+    <span></span>
+</a>
+
+
+    <nav id="menu">
+        <ul>
+            <li><a href="../index.html">HOME</a></li>
+            <li><a href="../about.html">ABOUT US</a></li>
+            <li><a href="../product.html">PRODUCT</a></li>
+            <li><a href="../blog.html">BLOG</a></li>
+            <li><a href="../contact.html">CONTACT US</a></li>
+
+            <!-- MOBILE MENU ICONS -->
+            <li class="mobile-icons">
+             <a href="login.html">
+             <i class="fa fa-user"></i>
+             </a>
+
+             <a href="cart.html">
+             <i class="fa fa-cart-shopping"></i>
+             </a>
+            </li>
+
+        </ul>
+    </nav>
+
+    <!-- DESKTOP ICONS -->
+    <div class="icons">
+        <a href="login.html">
+        <i class="fa fa-user"></i>
+        </a>
+        <a href="cart.html">
+        <i class="fa fa-cart-shopping"></i>
+        </a>
+    </div>
+
+    <div class="menu-btn" onclick="mobileMenuToggle()">
+        <i class="fa fa-bars"></i>
+    </div>
+</header>
+
+   
+<div class="dashboard-wrapper">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <h3>User Panel</h3>
+
+        <ul>
+            <li onclick="showSection('profile')"><i class="fa fa-user"></i> Personal Info</li>
+            <li onclick="showSection('orders')"><i class="fa fa-box"></i> Orders</li>
+            <li><i class="fa fa-right-from-bracket"></i> Logout</li>
+        </ul>
+    </aside>
+
+    <!-- CONTENT -->
+    <main class="content">
+
+        <!-- PROFILE -->
+<section id="profile" class="section active">
+    <h2>Personal Information</h2>
+
+    <div class="profile-table-wrapper">
+        <table class="profile-table">
+            <tr>
+                <th>First Name</th>
+                <td>Sumit</td>
+            </tr>
+            <tr>
+                <th>Last Name</th>
+                <td>Pal</td>
+            </tr>
+            <tr>
+                <th>Email</th>
+                <td>email@sumitpal.com</td>
+            </tr>
+            <tr>
+                <th>Phone</th>
+                <td>+91 98765 43210</td>
+            </tr>
+            <tr>
+                <th>Address</th>
+                <td>B-113, Kalkaji, New Delhi</td>
+            </tr>
+            <tr>
+                <th>Zip Code</th>
+                <td>000000</td>
+            </tr>
+        </table>
+    </div>
+
+    <button class="btn">Edit Profile</button>
+</section>
+
+
+        <!-- ORDERS -->
+        <section id="orders" class="section">
+            <h2>Your Orders</h2>
+
+            <table>
+                <tr>
+                    <th>Product</th>
+                    <th>Price</th>
+                    <th>Status</th>
+                </tr>
+                <tr>
+                    <td>Lavender Perfume</td>
+                    <td>₹1100</td>
+                    <td>Delivered</td>
+                </tr>
+                <tr>
+                    <td>Rose Perfume</td>
+                    <td>₹1200</td>
+                    <td>Processing</td>
+                </tr>
+                  <tr>
+                    <td>Lemon Grass Candle</td>
+                    <td>₹1050</td>
+                    <td>Processing</td>
+                </tr>
+                  <tr>
+                    <td>Lemongrass</td>
+                    <td>₹1400</td>
+                    <td>Processing</td>
+                </tr>
+                  <tr>
+                    <td>Tea Tree</td>
+                    <td>₹1800</td>
+                    <td>Processing</td>
+                </tr>
+            </table>
+        </section>
+    </main>
+</div>
+
+    <!--------------- footer-section--------------->
+   <footer class="footer">
+    <div class="footer-container">
+
+        <!-- Logo + About -->
+        <div class="footer-col footer-about">
+            <img src="perfumephoto/rare_hanu-removebg-preview.png" onclick="location.href='../index.html'" alt="Brand Logo" class="footer-logo" style="cursor: pointer;">
+            <p>
+                Discover premium, long-lasting fragrances crafted with passion & elegance.
+                We bring you luxurious scents for every mood, moment & identity.
+            </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../about.html">About us</a></li>
+                <li><a href="../product.html">Products</a></li>
+                <li><a href="../contact.html">Contact Us</a></li>
+                <li><a href="../blog.html">Blog</a></li>
+                <li><a href="../privacy.html">Privacy Policy</a></li>
+            </ul>
+        </div>
+
+        <!-- Follow Us + Contact -->
+        <div class="footer-col">
+    <h4>Follow Us</h4>
+
+    <div class="contact-infoo">
+         <style>
+   
+ .contact-infoo i{
+color: #7b4f2a;
+ }
+</style>
+            <p>
+  <i class="fa-solid fa-phone"></i>
+  <a href="tel:+919927487540">+91 9927487540</a>
+</p>
+
+<br>
+
+<p>
+  <i class="fa-solid fa-envelope"></i>
+  <a href="mailto:support@Rarehanu.com">support@Rarehanu.com</a>
+</p>
+         </div>
+<br>
+    <div class="social-links">
+        <!-- Facebook -->
+        <a href="https://www.facebook.com/rareessentialoils" target="_blank">
+            <i class="fa-brands fa-facebook-f"></i>
+        </a>
+        <!-- Instagram -->
+        <a href="https://www.instagram.com/rareessentialoils/" target="_blank">
+            <i class="fa-brands fa-instagram"></i>
+        </a>
+        <!-- YouTube -->
+        <a href="https://youtube.com" target="_blank">
+            <i class="fa-brands fa-youtube"></i>
+        </a>
+    </div>
+</div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2025 RARE HANU | Designed & Developed with 
+            <a href="https://tssgtech.com" target="_blank">Tssg-Tech</a>
+        </p>
+    </div>
+</footer>
+
+
+<script>
+    function showSection(id){
+    document.querySelectorAll('.section').forEach(sec=>{
+        sec.classList.remove('active');
+    });
+
+    document.querySelectorAll('.sidebar li').forEach(li=>{
+        li.classList.remove('active');
+    });
+
+    document.getElementById(id).classList.add('active');
+    event.target.classList.add('active');
+}
+</script>
+
+</body>
+</html>
